@@ -1,27 +1,29 @@
 # Hi, I'm Talha Muhammad Ali
 
-**Full stack developer and automation specialist in Lahore, Pakistan (UTC+5).**
-I build business software, websites and AI-powered workflows. 5+ years working with UK and Gulf-based clients through my practice, [Vertex Solutions](https://vertexsolutions.world).
+### ERP · POS · CRM · Automation workflows · Website development
 
-### What I do
+I build the systems businesses run on: software for stock, sales and customers, websites that bring in enquiries, and automations that take over repetitive work. 5+ years working with UK and Gulf-based clients through my practice, [Vertex Solutions](https://vertexsolutions.world). Based in Lahore, Pakistan (UTC+5).
 
-- **Business software:** ERP, point of sale and inventory systems
-- **Web:** Django, React and WordPress sites, from first draft to deployment
-- **Automation and AI:** connecting tools with n8n, Make and Zapier, and adding LLM APIs to everyday workflows
+## What I do
 
-### Projects
-
-| Project | What it is | Built with |
+| Area | What I build | Tools |
 | --- | --- | --- |
-| [Alfa-Mart](https://github.com/TalhaMAli/Alfa-Mart) | Multi-vendor store with vendor dashboards, cart, and card or cash-on-delivery checkout | Django, Stripe |
-| [yasin-dental-care](https://github.com/TalhaMAli/yasin-dental-care) | Dental clinic website with WhatsApp booking ([live](https://yasindentalcare.online)) | React, Vite, Tailwind |
-| Vertex 24K | ERP for jewellery businesses (private) | Django, Firebase |
-| Vertex Flow | Inventory system for a sanitary-ware store (private) | React, TypeScript, Firebase |
+| **ERP** | Inventory, sales and operations systems, custom-built or on Odoo | Odoo, Python, Django, Firebase |
+| **POS** | Billing and stock software for shops, including POS with FBR tax invoicing for Pakistan | Odoo POS, Python, PyQt, React |
+| **CRM** | Lead and customer management, connected to the tools a team already uses | GoHighLevel, custom CRM software |
+| **Automation workflows** | Connected apps, automatic follow-ups, and AI steps inside everyday processes | n8n, Make, Zapier, Zoho Flow, OpenAI, Claude and Gemini APIs |
+| **Website development** | Business websites and online stores, from design to launch | WordPress, React, Django, Tailwind |
 
-### Tools
+## Selected projects
 
-`Python` `Django` `JavaScript` `TypeScript` `React` `Node.js` `Flutter` `Firebase` `WordPress` `Odoo` `n8n` `Make` `Zapier`
+| Project | Area | What it is | Built with |
+| --- | --- | --- | --- |
+| **Vertex 24K** (private) | ERP | Business management system for jewellery stores | Django, Firebase |
+| **Vertex Flow** (private) | POS, inventory | Retail and stock system for a sanitary-ware store | React, TypeScript, Firebase |
+| **FBR POS** (private) | POS | Desktop point-of-sale app for Pakistan | Python, PyQt |
+| [**Alfa-Mart**](https://github.com/TalhaMAli/Alfa-Mart) | Website | Multi-vendor online store with vendor dashboards, cart and checkout | Django, Stripe |
+| [**Yasin Dental Care**](https://github.com/TalhaMAli/yasin-dental-care) | Website | Dental clinic website with WhatsApp booking ([live site](https://yasindentalcare.online)) | React, Vite, Tailwind |
 
-### Get in touch
+## Work with me
 
-[LinkedIn](https://www.linkedin.com/in/talhaali110) · [vertexsolutions.world](https://vertexsolutions.world)
+Need an ERP, POS, CRM, website or automation? Message me on [LinkedIn](https://www.linkedin.com/in/talhaali110) or visit [vertexsolutions.world](https://vertexsolutions.world).
