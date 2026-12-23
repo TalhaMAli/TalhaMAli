@@ -10,7 +10,7 @@ I build the systems businesses run on: software for stock, sales and customers, 
 | --- | --- | --- |
 | **ERP** | Inventory, sales and operations systems, custom-built or on Odoo | Odoo, Python, Django, Firebase |
 | **POS** | Billing and stock software for shops, including POS with FBR tax invoicing for Pakistan | Odoo POS, Python, PyQt, React |
-| **CRM** | Lead and customer management, connected to the tools a team already uses | GoHighLevel, custom CRM software |
+| **CRM** | Lead and customer management, connected to the tools a team already uses | Zoho, custom CRM software |
 | **Automation workflows** | Connected apps, automatic follow-ups, and AI steps inside everyday processes | n8n, Make, Zapier, Zoho Flow, OpenAI, Claude and Gemini APIs |
 | **Website development** | Business websites and online stores, from design to launch | WordPress, React, Django, Tailwind |
 
