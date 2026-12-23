@@ -22,7 +22,7 @@ I build the systems businesses run on: software for stock, sales and customers, 
 | **Vertex Flow** (private) | POS, inventory | Retail and stock system for a sanitary-ware store | React, TypeScript, Firebase |
 | **FBR POS** (private) | POS | Desktop point-of-sale app for Pakistan | Python, PyQt |
 | [**Alfa-Mart**](https://github.com/TalhaMAli/Alfa-Mart) | Website | Multi-vendor online store with vendor dashboards, cart and checkout | Django, Stripe |
-| [**Yasin Dental Care**](https://github.com/TalhaMAli/yasin-dental-care) | Website | Dental clinic website with WhatsApp booking ([live site](https://yasindentalcare.online)) | React, Vite, Tailwind |
+| [**Yasin Dental Care**](https://github.com/TalhaMAli/yasin-dental-care) | Website | Dental clinic website with WhatsApp booking: React version here, [live site](https://yasindentalcare.online) on WordPress | React, Tailwind, WordPress |
 
 ## Work with me
 
