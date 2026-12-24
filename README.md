@@ -17,7 +17,6 @@ Most of my work is custom software, built around how a business already runs: ER
 
 | Experience | Details |
 | --- | --- |
-| **5+ years** | Working with UK and Gulf-based clients |
 | **11 websites** | For transport, retail, recruitment, healthcare and more |
 | **5 software products** | ERP and POS for jewellery, retail, food and healthcare |
 
