@@ -14,15 +14,40 @@ I build the systems businesses run on: software for stock, sales and customers, 
 | **Automation workflows** | Connected apps, automatic follow-ups, and AI steps inside everyday processes | n8n, Make, Zapier, Zoho Flow, OpenAI, Claude and Gemini APIs |
 | **Website development** | Business websites and online stores, from design to launch | WordPress, React, Django, Tailwind |
 
-## Selected projects
+## Business software
 
-| Project | Area | What it is | Built with |
-| --- | --- | --- | --- |
-| **Vertex 24K** (private) | ERP | Business management system for jewellery stores | Django, Firebase |
-| **Vertex Flow** (private) | POS, inventory | Retail and stock system for a sanitary-ware store | React, TypeScript, Firebase |
-| **FBR POS** (private) | POS | Desktop point-of-sale app for Pakistan | Python, PyQt |
-| [**Alfa-Mart**](https://github.com/TalhaMAli/Alfa-Mart) | Website | Multi-vendor online store with vendor dashboards, cart and checkout | Django, Stripe |
-| [**Yasin Dental Care**](https://github.com/TalhaMAli/yasin-dental-care) | Website | Dental clinic website with WhatsApp booking: React version here, [live site](https://yasindentalcare.online) on WordPress | React, Tailwind, WordPress |
+| Product | Area | What it does |
+| --- | --- | --- |
+| **Vertex 24K** | ERP, POS | Gold and jewellery stores: weight-based pricing, stone and making charges, billing, stock |
+| **Vertex Flow** | POS, inventory | Sanitary-ware retail: barcode billing, suppliers, stock control, profit reports |
+| **Vertex Pie** | POS | Bakeries and food service: sales, stock and daily shop operations |
+| **Vertex Rahbar** | Custom ERP | Rehabilitation centres: patient administration, records and daily workflows |
+| **FBR POS** | POS | Desktop point-of-sale app for Pakistan |
+
+These are private products, so their code isn't on GitHub. Ask me for details.
+
+## Websites
+
+| Website | Type | Market |
+| --- | --- | --- |
+| [Bedford Executive Cars](https://bedfordexecutivecars.com) | Chauffeur service | UK |
+| [A&K Direct](https://aandkdirect.com) | Trade printing and supplies store | UK |
+| [Your Driving Lessons](https://yourdrivinglessons.com) | Driving school | UK |
+| [YAZ360 Digital](https://yaz360digital.com) | Digital agency | UK |
+| [Infinity Talents Group](https://infinitytalentsgroup.com) | International recruitment | International |
+| [Evolve Partnership Group](https://evolvepartnershipgroup.com) | Corporate website | International |
+| [Outsy](https://outsy.org) | Travel | International |
+| [Gold Galleria](https://goldgalleria.co) | Jewellery store | Pakistan |
+| Safa Jewels | Jewellery store | Pakistan |
+| [Yasin Dental Care](https://yasindentalcare.online) | Dental clinic | Pakistan |
+| [Pride Seed Store](https://prideseedstore.com) | Agricultural seed store | Pakistan |
+
+More on [my portfolio](https://vertexsolutions.world/en/our-work/).
+
+## Code on GitHub
+
+- [**Alfa-Mart**](https://github.com/TalhaMAli/Alfa-Mart): multi-vendor online store with vendor dashboards, cart and checkout (Django, Stripe)
+- [**yasin-dental-care**](https://github.com/TalhaMAli/yasin-dental-care): React version of the dental clinic website (React, Vite, Tailwind)
 
 ## Work with me
 
