@@ -2,7 +2,7 @@
 
 ### ERP · POS · CRM · Automation workflows · Website development
 
-I build the systems businesses run on: software for stock, sales and customers, websites that bring in enquiries, and automations that take over repetitive work. 5+ years working with UK and Gulf-based clients through my practice, [Vertex Solutions](https://vertexsolutions.world). Based in Lahore, Pakistan (UTC+5).
+I build the systems businesses run on: software for stock, sales and customers, websites that bring in enquiries, and automations that take over repetitive work. 5+ years working with UK and Gulf-based clients through my practice, [Vertex Solutions](https://vertexsolutions.world). Based in Lahore, Pakistan.
 
 ## What I do
 
@@ -51,4 +51,9 @@ More on [my portfolio](https://vertexsolutions.world/en/our-work/).
 
 ## Work with me
 
-Need an ERP, POS, CRM, website or automation? Message me on [LinkedIn](https://www.linkedin.com/in/talhaali110) or visit [vertexsolutions.world](https://vertexsolutions.world).
+Need an ERP, POS, CRM, website or automation? Get in touch:
+
+- **Email:** [talhaalis110@gmail.com](mailto:talhaalis110@gmail.com)
+- **LinkedIn:** [talhaali110](https://www.linkedin.com/in/talhaali110)
+- **Website:** [vertexsolutions.world](https://vertexsolutions.world)
+- **My time zone:** Pakistan Standard Time (PKT, UTC+5)
