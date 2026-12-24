@@ -32,13 +32,13 @@ Most of my work is custom software, built around how a business already runs: ER
 
 | Product | Area | What it does |
 | --- | --- | --- |
-| **Vertex 24K** | ERP, POS | Gold and jewellery stores: weight-based pricing, stone and making charges, billing, stock |
+| [**Vertex 24K**](https://github.com/TalhaMAli/Vertex-24K) | ERP, POS | Gold and jewellery stores: weight-based pricing, stone and making charges, billing, stock |
 | **Vertex Flow** | POS, inventory | Sanitary-ware retail: barcode billing, suppliers, stock control, profit reports |
 | **Vertex Pie** | POS | Bakeries and food service: sales, stock and daily shop operations |
 | **Vertex Rahbar** | Custom ERP | Rehabilitation centres: patient administration, records and daily workflows |
 | **FBR POS** | POS | Desktop point-of-sale app for Pakistan |
 
-These are private products, so their code isn't on GitHub. Ask me for details.
+These are private products, so their code isn't on GitHub. [See screenshots of Vertex 24K](https://github.com/TalhaMAli/Vertex-24K), or ask me for a demo.
 
 ## Websites
 
