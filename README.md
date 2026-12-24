@@ -96,7 +96,7 @@ These are private products, so their code isn't on GitHub. Ask me for details.
 | [Evolve Partnership Group](https://evolvepartnershipgroup.com) | Corporate website | International |
 | [Outsy](https://outsy.org) | Travel | International |
 | [Gold Galleria](https://goldgalleria.co) | Jewellery store | Pakistan |
-| Safa Jewels | Jewellery store | Pakistan |
+| [Safa Jewels](https://safajewels.shop) | Jewellery store | Pakistan |
 | [Yasin Dental Care](https://yasindentalcare.online) | Dental clinic | Pakistan |
 | [Pride Seed Store](https://prideseedstore.com) | Agricultural seed store | Pakistan |
 
