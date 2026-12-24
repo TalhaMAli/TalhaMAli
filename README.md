@@ -1,13 +1,13 @@
-![Talha Muhammad Ali. I build custom software, ERP, POS and CRM systems, automation and websites.](assets/banner.svg)
+![Talha Muhammad Ali. I build custom software, ERP, POS and CRM systems, automation and websites.](https://raw.githubusercontent.com/TalhaMAli/TalhaMAli/main/assets/banner.svg)
 
 # Hi, I'm Talha Muhammad Ali
 
 **Custom software · ERP · POS · CRM · Automation workflows · Website development**
 
-[![LinkedIn](assets/badges/linkedin.svg)](https://www.linkedin.com/in/talhaali110)
-[![X](assets/badges/x.svg)](https://x.com/aric_110)
-[![Email](assets/badges/email.svg)](mailto:talhaalis110@gmail.com)
-[![Website](assets/badges/website.svg)](https://vertexsolutions.world)
+[![LinkedIn](https://raw.githubusercontent.com/TalhaMAli/TalhaMAli/main/assets/badges/linkedin.svg)](https://www.linkedin.com/in/talhaali110)
+[![X](https://raw.githubusercontent.com/TalhaMAli/TalhaMAli/main/assets/badges/x.svg)](https://x.com/aric_110)
+[![Email](https://raw.githubusercontent.com/TalhaMAli/TalhaMAli/main/assets/badges/email.svg)](mailto:talhaalis110@gmail.com)
+[![Website](https://raw.githubusercontent.com/TalhaMAli/TalhaMAli/main/assets/badges/website.svg)](https://vertexsolutions.world)
 
 ## About me
 
@@ -23,11 +23,11 @@ Most of my work is custom software, built around how a business already runs: ER
 
 ## What I do
 
-<picture><source media="(max-width: 600px)" srcset="assets/services-mobile.svg"><img src="assets/services.svg" alt="Custom software for web, desktop and mobile. ERP, custom-built or on Odoo. POS with FBR tax invoicing. CRM with Zoho or custom software. Automation with connected apps and AI. Business websites and online stores."></picture>
+<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/TalhaMAli/TalhaMAli/main/assets/services-mobile.svg"><img src="https://raw.githubusercontent.com/TalhaMAli/TalhaMAli/main/assets/services.svg" alt="Custom software for web, desktop and mobile. ERP, custom-built or on Odoo. POS with FBR tax invoicing. CRM with Zoho or custom software. Automation with connected apps and AI. Business websites and online stores."></picture>
 
 ## Tools
 
-<picture><source media="(max-width: 600px)" srcset="assets/tools-mobile.svg"><img src="assets/tools.svg" alt="Python, Django, PyQt, Odoo, Firebase, Flutter, Node.js, TypeScript, WordPress, WooCommerce, Elementor, React, JavaScript, Tailwind CSS, Stripe, Zoho, Activepieces, n8n, Make, Zapier, OpenAI, Claude, Gemini, Cloudflare, Netlify, GitHub."></picture>
+<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/TalhaMAli/TalhaMAli/main/assets/tools-mobile.svg"><img src="https://raw.githubusercontent.com/TalhaMAli/TalhaMAli/main/assets/tools.svg" alt="Python, Django, PyQt, Odoo, Firebase, Flutter, Node.js, TypeScript, WordPress, WooCommerce, Elementor, React, JavaScript, Tailwind CSS, Stripe, Zoho, Activepieces, n8n, Make, Zapier, OpenAI, Claude, Gemini, Cloudflare, Netlify, GitHub."></picture>
 
 ## Business software
 
