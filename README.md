@@ -1,4 +1,4 @@
-![Talha Muhammad Ali: custom software, ERP, POS, CRM, automation and websites](assets/banner.svg)
+![Talha Muhammad Ali. I build custom software, ERP, POS and CRM systems, automation and websites.](assets/banner.svg)
 
 # Hi, I'm Talha Muhammad Ali
 
