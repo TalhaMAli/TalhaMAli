@@ -60,7 +60,7 @@ More on [my portfolio](https://vertexsolutions.world/en/our-work/).
 
 ## Code on GitHub
 
-- [**Alfa-Mart**](https://github.com/TalhaMAli/Alfa-Mart): multi-vendor online store with vendor dashboards, cart and checkout (Django, Stripe)
+- [**Alfa-Mart**](https://github.com/TalhaMAli/Alfa-Mart): multi-vendor online store with vendor dashboards, cart, checkout and an AI customer service chatbot (Django, Stripe, Tawk.to)
 - [**yasin-dental-care**](https://github.com/TalhaMAli/yasin-dental-care): React version of the dental clinic website (React, Vite, Tailwind)
 
 ## Work with me
