@@ -68,3 +68,5 @@ More on [my portfolio](https://vertexsolutions.world/en/our-work/).
 Need custom software, an ERP, POS or CRM, a website or an automation? Email [talhaalis110@gmail.com](mailto:talhaalis110@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/talhaali110).
 
 Pakistan Standard Time (PKT, UTC+5)
+
+<p align="center"><img src="https://raw.githubusercontent.com/TalhaMAli/TalhaMAli/main/assets/outlaw.gif" width="320" height="320" alt="Red and black animated outlaw in a wide hat, with glowing eyes and drifting smoke"></p>
